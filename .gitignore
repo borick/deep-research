@@ -1,0 +1,6 @@
+# Generated reports and the fetched-page cache — reproducible, often large.
+reports/
+
+# Node
+node_modules/
+npm-debug.log*

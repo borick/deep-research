@@ -42,7 +42,7 @@ OPTIONS
 
 EXAMPLES
   node bin/research.js "what changed in EU AI Act enforcement in 2026"
-  node bin/research.js "how does my hub app do search" --offline "C:/Users/boris/Documents/Command Center"
+  node bin/research.js "how does my hub app do search" --offline "./my-notes"
 `.trim();
 
 /* ------------------------------------------------------------------ args */

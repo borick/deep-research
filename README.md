@@ -121,7 +121,7 @@ Research a local folder instead of the web. Same pipeline — plan, rank, extrac
 verify, synthesise — with the fetch stage swapped for a directory walk:
 
 ```bash
-node bin/research.js "what is my launch plan" --offline "C:/Users/boris/Documents/Command Center"
+node bin/research.js "what is my launch plan" --offline "./my-notes"
 ```
 
 Reads `.md .txt .html .json .csv .rst .org .log`, skipping `node_modules`, `.git`,
@@ -245,7 +245,7 @@ On this machine (3090, `llama3.1:8b`, SearXNG):
 | :--- | :--- | :--- | ---: |
 | Web, deep | defaults (6 questions, 24 sources, 2 rounds) | 159 grounded claims, 24 sources, 2/161 rejected | 24 min |
 | Web, quick | 3 questions, 8 sources, 1 round | 58 grounded claims, 8 sources, 2/60 rejected | 110s |
-| Offline | Command Center folder, 2 questions | 29 grounded claims, 12 docs, 2/31 rejected | 66s |
+| Offline | local notes folder, 2 questions | 29 grounded claims, 12 docs, 2/31 rejected | 66s |
 
 Roughly **3 minutes per sub-question**. Extraction dominates; searching and
 fetching are seconds. Use the quick settings unless you actually want depth.
@@ -279,6 +279,5 @@ src/report.js       markdown rendering
 scripts/model-ab.mjs  model comparison harness
 ```
 
-Status: standalone and working. Mission Control integration is **not** built —
-that is deliberately the next phase, per
-`Documents/Command Center/DEEP-RESEARCH.md`.
+Status: standalone and working. Integration into a larger agent runner is
+**not** built — that is deliberately the next phase.
